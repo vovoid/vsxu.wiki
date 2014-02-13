@@ -13,7 +13,7 @@ The KDE project has a nice hints page for students which you might want to read 
 **Note:** In order for us to consider your application, kindly send us a patch or a pull request by fixing any of the issues you find in VSXu. You can find  a few issues we currently have in  at our [issue tracker](https://github.com/vovoid/vsxu/issues?milestone=4&state=open).
 
 
-Ideas List for Google Summer of Code 2013.
+Ideas List for Google Summer of Code 2014.
 ------------------------------------------
 **Project**: Porting VSXu to SDL2
 
