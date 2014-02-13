@@ -53,7 +53,7 @@ Ideas List for Google Summer of Code 2014.
 
 **Expected results**: A V8 module, which can at the very least perform basic arithmetic tasks, and declare all the input and output variables it uses to the engine.
 
-**Bonus tasks**: Expose more of engine's functionality to the module via. Javascript bindings.
+**Bonus tasks**: Expose more of engine's functionality to the module via. Javascript bindings. (Mesh data type handling, OpenGL calls)
 
 **Knowledge Prerequisite**: C++, OpenGL(can be picked up as the project progresses), .
 
