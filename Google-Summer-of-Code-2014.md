@@ -31,6 +31,22 @@ Ideas List for Google Summer of Code 2014.
 
 ***
 
+**Project**: Implement a crowd-sourced (wiki-like) automatic documentation system for VSXu's modules and parameters
+
+**Brief explanation**: [Read more here] (https://github.com/vovoid/vsxu/issues/138)
+
+**Expected results**: A working documentation system with export -> crowdsourcing -> import
+
+**Bonus tasks**: Make the site fit in with the design of VSXu.com (CSS)
+
+**Knowledge Prerequisite**: A little C++, HTML, PHP
+
+**Mentor**: jaw
+
+**Difficulty**: Medium
+
+***
+
 **Project**: Implement a V8 module.
 
 **Brief explanation**: Each module in VSXu is currently coded beforehand in C++ and can be used in VSXu, without any change in the functionality it offers. We want to be able to write VSXu modules in Javascript, so that their functionality can be changed at run time easily, without the need for a recompilation. A basic reference implementation for this is already done by jaw. So you can use that as a starting point.
