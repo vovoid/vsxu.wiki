@@ -46,6 +46,19 @@ Ideas List for Google Summer of Code 2014.
 **Difficulty**: Medium
 
 ***
+**Project**: Implement a Video File Input and Output module.
+
+**Brief explanation**: VSXu needs to be able to get input from a Video File, preferably using libav, and also be able to stream output to a file/multiple files. A current reference implementation is already done by saidinesh5 and can be used as a guideline for this project. The project also needs to be able to read Audio from the Video file.
+
+**Expected results**: A Video IO module which can handle majority of video files and give VSXu access to the raw image frames and audio output.
+
+**Knowledge Prerequisite**: C++, OpenGL(can be picked up as the project progresses), Multithreaded programming.
+
+**Mentor**: saidinesh5
+
+**Difficulty**: Medium.
+
+***
 
 **Project**: Implement a V8 module.
 
@@ -62,3 +75,4 @@ Ideas List for Google Summer of Code 2014.
 **Difficulty**: Hard.
 
 ***
+
