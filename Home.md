@@ -1,2 +1,2 @@
-Welcome to the vsxu wiki!
-[[test page]]
+# Welcome to the VSXU Wiki!
+## Feel free to contribute
